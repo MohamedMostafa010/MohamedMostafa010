@@ -11,13 +11,12 @@
 <a href="mailto:mohamedmostafa10110@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="34" /></a>
 <a href="https://mohamedmostafa010.github.io/"><img src="https://img.shields.io/badge/Website-222222?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" height="34" /></a>
  
-<br><br>
  
-<a href="https://tryhackme.com/p/mohamedmostafa11"><img src="https://tryhackme-badges.s3.amazonaws.com/mohamedmostafa11.png" alt="TryHackMe stats and streak" height="90" /></a>
- 
-<br>
- 
-<a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2"><img src="https://img.shields.io/badge/eCIR-Certified_Incident_Responder-6f42c1?style=flat-square" alt="eCIR Certified Incident Responder" /></a>
+<p>
+  <a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2"><img src="https://templates.images.credential.net/1692188741409167062845635450211.png" alt="eCIR Certified Incident Responder" height="140" align="middle" /></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://tryhackme.com/p/mohamedmostafa11"><img src="https://tryhackme-badges.s3.amazonaws.com/mohamedmostafa11.png" alt="TryHackMe stats and streak" height="100" align="middle" /></a>
+</p>
  
 </div>
  
@@ -57,7 +56,7 @@ flowchart LR
  
 ## 🧰 Toolbox
  
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
   <img src="https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" />
   <img src="https://img.shields.io/badge/Wazuh-3595F9?style=flat-square" alt="Wazuh" />
