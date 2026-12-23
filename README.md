@@ -1,108 +1,105 @@
-# 👋 Hi, I'm Mohamed Mostafa Ali
- 
 <div align="center">
-  <img src="assets/GithubProfileImage.png" alt="Mohamed Mostafa Ali" width="285" />
+ 
+<img src="assets/GithubProfileImage.png" alt="Mohamed Mostafa Ali" width="260" />
+ 
+# Hey, I'm Mohamed 👋
+ 
+**I attack my own labs so I can learn how to catch attackers.**
+ 
+<a href="https://www.linkedin.com/in/mohamedmostafaali"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="34" /></a>
+<a href="https://medium.com/@mohamedmostafa10110"><img src="https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" height="34" /></a>
+<a href="mailto:mohamedmostafa10110@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="34" /></a>
+<a href="https://mohamedmostafa010.github.io/"><img src="https://img.shields.io/badge/Website-222222?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" height="34" /></a>
+ 
+<br><br>
+ 
+<a href="https://tryhackme.com/p/mohamedmostafa11"><img src="https://tryhackme-badges.s3.amazonaws.com/mohamedmostafa11.png" alt="TryHackMe stats and streak" height="90" /></a>
+ 
+<br>
+ 
+<a href="https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2"><img src="https://img.shields.io/badge/eCIR-Certified_Incident_Responder-6f42c1?style=flat-square" alt="eCIR Certified Incident Responder" /></a>
+ 
 </div>
  
-<h3 align="center">eCIR-Certified Cybersecurity Graduate | SOC Operations & Incident Response | Detection Engineering</h3>
+---
  
-Focused on the defensive side of security, which means spotting suspicious activity, working out what happened, and responding to it. Hands-on practice is how I learn best, whether that means building a lab, attacking it, or studying the traces it leaves.
+## 🔁 How I learn
  
-- 🛡️ **[eCIR, Certified Incident Responder](https://certs.ine.com/2401aa2b-3de1-4e28-8a6c-57f83e658cf2)** by INE Security (December 2026)
-- 🎓 **Bachelor of Computer Science, Cybersecurity** from the Arab Academy for Science, Technology & Maritime Transport, with a GPA of 3.64/4.0 (Excellent with Honors), ranked 2nd in the major
-- 🏆 **Top 1% on TryHackMe**, with 310+ rooms completed
-- 📄 **Presented a research paper** on ExeRay at the 9th IUGRC, MTC Cairo
+```mermaid
+flowchart LR
+    A["🏗️ Build a lab"] --> B["⚔️ Attack it"]
+    B --> C["📡 Capture the traces"]
+    C --> D["🛡️ Detect it"]
+    D --> E["✍️ Write it up"]
+    E --> A
+```
  
 ---
  
-## 🛠️ Technical Skills
+## 🧪 What's in my repos
  
-| Area | Tools and topics |
-|---|---|
-| **Security Operations** | SOC, Incident Response, Detection Engineering, MITRE ATT&CK, Splunk, ELK, Wazuh, EDR |
-| **Security Tools** | Wireshark, Nmap, Metasploit, MISP, OpenCTI, Honeypots, Malware Analysis |
-| **Networking & Infrastructure** | Routing & Switching, Active Directory, Linux, Windows, Docker, Azure, Terraform |
-| **Programming** | Python, C/C++, Java, Bash, PowerShell, OOP, Data Structures |
-| **ML for Security** | TensorFlow, Scikit-learn, Feature Engineering, Model Evaluation |
-| **Web** | HTML, CSS, JavaScript, PHP, Apache, Nginx, ModSecurity |
+### 🛡️ Catching things
+- [**ExeRay**](https://github.com/MohamedMostafa010/ExeRay) asks "is this Windows file malicious?" without running it
+- [**IoTCPS-AI-IDS**](https://github.com/MohamedMostafa010/IoTCPS-AI-IDS) spots attacks hiding in IoT traffic with a neural network
+- [**DroneSentinel**](https://github.com/MohamedMostafa010/DroneSentinel) detects and tracks drones in real time
  
----
+### ⚔️ Breaking things
+- [**C2Lab**](https://github.com/MohamedMostafa010/C2Lab) builds a Sliver C2 server and bots on Azure, all from Terraform
+- [**Metasploitable 2 Pentest**](https://github.com/MohamedMostafa010/Metasploitable2_Pentest_46Findings) walks through 46 findings and how to fix them
  
-## 🚀 Featured Projects
+### 🍯 Trapping things
+- [**SSH Honeypot**](https://github.com/MohamedMostafa010/SSH_Honeypot_Project_Pshitt) lures SSH attackers and reports their IPs to AbuseIPDB
+- [**Conpot ICS Honeypot**](https://github.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab) shows what reconnaissance against an industrial system looks like
  
-| Project | What it does |
-|---|---|
-| **[DroneSentinel](https://github.com/MohamedMostafa010/DroneSentinel)** | Graduation project. Real-time drone detection and tracking with YOLO and BoT-SORT (97.8% mAP@50) |
-| **[ExeRay](https://github.com/MohamedMostafa010/ExeRay)** | Windows malware classifier using static file features and heuristic rules |
-| **[IoTCPS-AI-IDS](https://github.com/MohamedMostafa010/IoTCPS-AI-IDS)** | Neural network separating attacks from normal IoT traffic (99.6% accuracy on IoTID20) |
-| **[Sliver C2 & Botnet Lab](https://github.com/MohamedMostafa010/C2Lab)** | Cloud red team lab on Azure with Terraform, capturing traffic for detection |
-| **[SSH Honeypot](https://github.com/MohamedMostafa010/SSH_Honeypot_Project_Pshitt)** | Azure honeypot that reports attacker IPs to AbuseIPDB |
-| **[Conpot ICS Honeypot](https://github.com/MohamedMostafa010/Conpot_ICS_Honeypot_Lab)** | Analysis of Nmap reconnaissance against an ICS honeypot using Wireshark |
-| **[Metasploitable 2 Assessment](https://github.com/MohamedMostafa010/Metasploitable2_Pentest_46Findings)** | Team penetration test with 46 findings and remediation guidance |
- 
-> ⚠️ The offensive labs and malware work here are for education and authorized testing only. Run them in isolated environments that you own.
- 
-👉 [See all repositories](https://github.com/MohamedMostafa010?tab=repositories)
+> ⚠️ Everything offensive here is for learning and authorized testing only. Use isolated labs that you own, and never point these tools at anyone else's systems.
  
 ---
  
-## 💼 Experience
+## 🧰 Toolbox
  
-| Role | Where | When |
-|---|---|---|
-| Cybersecurity Instructor | Quantum AI | Nov 2026 – Present |
-| Teaching Assistant, Computer Networks | AASTMT | Sep 2026 – Present |
-| IT Intern | Juhayna Food Industries | Sep 2026 |
-| SecOps Intern | BARQ Systems | Feb – Mar 2026 |
-| SOC Analyst Intern | WE Innovate Bootcamp | Aug – Sep 2025 |
-| IT Intern | National Bank of Egypt | Aug – Sep 2024 |
- 
----
- 
-## ✍️ Writing on Medium
- 
-- [HTTPS Decryption in Wireshark: Master Secrets, Key Logs and SNI](https://medium.com/meetcyber/the-ultimate-guide-to-https-decryption-in-wireshark-master-secrets-key-logs-sni-explained-with-a796464837dd)
-- [Build an Offensive MCP Server with Docker for Claude Desktop](https://medium.com/meetcyber/offensive-mcp-server-with-docker-for-claude-desktop-build-your-own-pentesting-tools-step-by-step-8cdcf140d4f7)
-- [Memory Forensics: Investigating a Compromised Windows XP Machine](https://medium.com/@mohamedmostafa10110/hands-on-memory-forensics-a-dfir-investigation-of-a-compromised-windows-xp-machine-ed8a6ea7993c)
-- [Macro Malware Analysis and Reverse Engineering](https://medium.com/@mohamedmostafa10110/malware-analysis-and-reverse-engineering-report-a-hands-on-journey-through-macro-malware-eb95fde9f8de)
- 
-👉 [Read all my articles](https://medium.com/@mohamedmostafa10110)
- 
----
- 
-<details>
-<summary><strong>📚 Courses & Self-Study</strong></summary>
- 
-- AMIT SOC Diploma (100% on the final project)
-- CCNA 200-301
-- CompTIA Cybersecurity Analyst (CySA+ CS0-003)
-- CompTIA Linux+ XK0-005
-- CompTIA Security+ SY0-601
-- Fortinet FortiGate 7.6 Operator
-- Junior Penetration Tester (eJPTv1)
-- MCSA (Active Directory Part)
-- Microsoft Azure Fundamentals AZ-900
-- TryHackMe SOC Level 1 and SOC Level 2 Learning Paths
- 
-</details>
+<p>
+  <img src="https://img.shields.io/badge/Splunk-000000?style=flat-square&logo=splunk&logoColor=white" alt="Splunk" />
+  <img src="https://img.shields.io/badge/Elastic-005571?style=flat-square&logo=elastic&logoColor=white" alt="Elastic" />
+  <img src="https://img.shields.io/badge/Wazuh-3595F9?style=flat-square" alt="Wazuh" />
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=flat-square&logo=metasploit&logoColor=white" alt="Metasploit" />
+  <br>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <br>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
+  <img src="https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" alt="Azure" />
+</p>
  
 ---
  
-## 🌐 Connect with Me
+## ✍️ From my blog
  
 <div align="center">
-  <a href="https://www.linkedin.com/in/mohamedmostafaali">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="42" />
-  </a>
-  <a href="https://mohamedmostafa010.github.io/">
-    <img src="https://img.shields.io/badge/Website-000000?style=for-the-badge&logo=About.me&logoColor=white" alt="Website" height="42" />
-  </a>
-  <a href="mailto:mohamedmostafa10110@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="42" />
-  </a>
-  <br><br>
-  <a href="https://tryhackme.com/p/mohamedmostafa11">
-    <img src="https://tryhackme-badges.s3.amazonaws.com/mohamedmostafa11.png" alt="TryHackMe Badge" height="80" />
-  </a>
+  <img src="assets/Medium.gif" alt="Medium blog posts" width="270" />
+</div>
+ 
+- 🔓 [Decrypting HTTPS in Wireshark](https://medium.com/meetcyber/the-ultimate-guide-to-https-decryption-in-wireshark-master-secrets-key-logs-sni-explained-with-a796464837dd)
+- 🤖 [Building an offensive MCP server for Claude Desktop](https://medium.com/meetcyber/offensive-mcp-server-with-docker-for-claude-desktop-build-your-own-pentesting-tools-step-by-step-8cdcf140d4f7)
+- 🧠 [Memory forensics on a compromised Windows XP machine](https://medium.com/@mohamedmostafa10110/hands-on-memory-forensics-a-dfir-investigation-of-a-compromised-windows-xp-machine-ed8a6ea7993c)
+- 🦠 [Taking apart macro malware](https://medium.com/@mohamedmostafa10110/malware-analysis-and-reverse-engineering-report-a-hands-on-journey-through-macro-malware-eb95fde9f8de)
+ 
+👉 [More on Medium](https://medium.com/@mohamedmostafa10110)
+ 
+---
+ 
+<div align="center">
+ 
+<img src="assets/Elliot_Alderson_Quote.png" alt="Elliot Alderson cybersecurity cartoon" width="300" />
+ 
+*"Perfect security is a myth; constant vigilance is not."*
+ 
+**Got an idea, a lab to share, or a bug in one of mine? Open an issue or say hi.** 😊
+ 
 </div>
  
